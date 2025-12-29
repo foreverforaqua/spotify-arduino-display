@@ -1,0 +1,21 @@
+# Wiring
+
+## LCD 16x2 (Parallel, 4-bit mode)
+LCD RS  -> Arduino D12  
+LCD E   -> Arduino D11  
+LCD D4  -> Arduino D2  
+LCD D5  -> Arduino D3  
+LCD D6  -> Arduino D4  
+LCD D7  -> Arduino D5  
+
+LCD VSS -> GND  
+LCD VDD -> 5V  
+LCD VO  -> Potentiometer wiper (contrast)  
+LCD RW  -> GND  
+LCD A   -> 5V (through resistor if needed)  
+LCD K   -> GND  
+
+## IR Receiver
+IR OUT -> Arduino D8  
+IR VCC -> 5V  
+IR GND -> GND  

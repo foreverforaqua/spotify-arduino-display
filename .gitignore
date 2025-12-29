@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# Spotify / API tokens
+.cache*
+token*
+secrets.py
+
+# Arduino
+*.hex
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
